@@ -13,6 +13,7 @@ Welcome to the 2014-03-DEVWEB-CHATHA wiki!
 ### 개발 일정
 
 ### 기획 및 UI
+* [UI 컨셉 프로토타입](https://www.fluidui.com/editor/live/preview/p_RIPXRwkERS3Il7aoTvdynZ7LrayraUdF.1414128168775) (10/24)
 
 ### 개발 문서
 
