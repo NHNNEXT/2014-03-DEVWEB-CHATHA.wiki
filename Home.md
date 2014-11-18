@@ -18,4 +18,4 @@ Welcome to the 2014-03-DEVWEB-CHATHA wiki!
 
 ### 스터디
 
-### 후기
+### 회고
